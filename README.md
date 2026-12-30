@@ -69,7 +69,7 @@ These shots are the real app.
 - Full Xbox / XInput coverage: A/B/X/Y, bumpers, triggers, View/Menu, L3/R3, D-pad, stick directions.
 - Mouse: left / right / middle click, drag, Back / Forward, vertical and horizontal wheel.
 - Keyboard capture, Copy / Cut / Paste, Refresh, macros, media keys, clock overlay.
-- **Turbo** per binding (0.1–60 Hz).
+- **Turbo** per binding.
 - Ten themes: Porcelain, Midnight, Sage, Clay, Graphite, Ocean, Dusk, Ember, Sand, Nord.
 - Close the window and PadPointer stays in the tray by default.
 
@@ -109,7 +109,7 @@ The Base-layer D-pad becomes a spatial picker: PadPointer indexes visible access
 
 ## Controller keyboard and clock
 
-**L3** (or **Open keyboard**) opens a QWERTY overlay that types into whatever already has focus. Default binds: D-pad moves, A types, B backspace, X space, Y shift, Menu Enter, View closes. The hint bar follows your remaps.
+Hold **LT** and tap **View / Back** (or click **Open keyboard**) to open a QWERTY overlay that types into whatever already has focus. Default binds: D-pad moves, A types, B backspace, X space, Y shift, Menu Enter, View closes. The hint bar follows your remaps.
 
 The clock overlay is a normal mapping (View / Back on Default Desktop). Toggle or hold, several styles, click-through, Windows system time.
 
