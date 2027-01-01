@@ -70,7 +70,7 @@ These shots are the real app.
 - Mouse: left / right / middle click, drag, Back / Forward, vertical and horizontal wheel.
 - Keyboard capture, Copy / Cut / Paste, Refresh, macros, media keys, clock overlay.
 - **Turbo** per binding.
-- Ten themes: Porcelain, Midnight, Sage, Clay, Graphite, Ocean, Dusk, Ember, Sand, Nord.
+- Light and dark themes to pick from: Porcelain, Midnight, Sage, Clay, Graphite, Ocean, Dusk, Ember, Sand, Nord, Sunflower, Tangerine, Flamingo, Mint, Lagoon, Limeade, Ruby, Jungle, Ultraviolet, and Fuchsia.
 - Close the window and PadPointer stays in the tray by default.
 
 ### Default LT media layer
